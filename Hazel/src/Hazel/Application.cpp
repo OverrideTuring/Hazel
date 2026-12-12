@@ -3,6 +3,7 @@
 
 #include "Hazel/Events/ApplicationEvent.h"
 #include "Hazel/Log.h"
+#include "Hazel/Input.h"
 
 #include <glad/glad.h>
 

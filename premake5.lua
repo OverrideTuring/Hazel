@@ -51,9 +51,13 @@ if not originalFlags then
     end
 end
 
-include "Hazel/vendor/GLFW"
-include "Hazel/vendor/Glad"
-include "Hazel/vendor/imgui"
+group "Dependencies"
+    include "Hazel/vendor/GLFW"
+    include "Hazel/vendor/Glad"
+    include "Hazel/vendor/imgui"
+
+group ""
+
 flags = originalFlags
 
 project "Hazel"
